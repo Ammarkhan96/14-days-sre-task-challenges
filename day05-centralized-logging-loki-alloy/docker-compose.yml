@@ -1,0 +1,59 @@
+services:
+  loki:
+    image: grafana/loki:3.7.0
+    container_name: sre05-loki
+    restart: unless-stopped
+    ports:
+      - "3101:3100"
+    command: -config.file=/etc/loki/loki-config.yml
+    volumes:
+      - ./loki/loki-config.yml:/etc/loki/loki-config.yml:ro
+      - loki_data:/loki
+    networks:
+      - logging
+
+  alloy:
+    image: grafana/alloy:latest
+    container_name: sre05-alloy
+    restart: unless-stopped
+    ports:
+      - "12346:12345"
+    command:
+      - run
+      - --server.http.listen-addr=0.0.0.0:12345
+      - --storage.path=/var/lib/alloy/data
+      - /etc/alloy/config.alloy
+    volumes:
+      - ./alloy/config.alloy:/etc/alloy/config.alloy:ro
+      - ./logs:/var/log/app:ro
+      - alloy_data:/var/lib/alloy/data
+    depends_on:
+      - loki
+    networks:
+      - logging
+
+  grafana:
+    image: grafana/grafana:12.1.0
+    container_name: sre05-grafana
+    restart: unless-stopped
+    ports:
+      - "3003:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin123
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+    depends_on:
+      - loki
+    networks:
+      - logging
+
+volumes:
+  loki_data:
+  alloy_data:
+  grafana_data:
+
+networks:
+  logging:
+    driver: bridge

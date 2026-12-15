@@ -1,0 +1,455 @@
+2026-12-15 16:30:22 ERROR Database connection failed
+2026-12-15 16:30:25 INFO Application started successfully
+2026-12-15 16:30:28 ERROR Database connection failed
+2026-12-15 16:30:31 ERROR Database connection failed
+2026-12-15 16:30:34 INFO Health check passed
+2026-12-15 16:30:37 INFO Health check passed
+2026-12-15 16:30:40 ERROR Database connection failed
+2026-12-15 16:30:43 INFO Application started successfully
+2026-12-15 16:30:46 ERROR Database connection failed
+2026-12-15 16:30:49 INFO Health check passed
+2026-12-15 16:30:52 WARNING High response time detected
+2026-12-15 16:30:55 INFO Health check passed
+2026-12-15 16:30:58 INFO Health check passed
+2026-12-15 16:31:01 INFO Health check passed
+2026-12-15 16:31:04 WARNING High response time detected
+2026-12-15 16:31:07 INFO Health check passed
+2026-12-15 16:31:10 INFO Health check passed
+2026-12-15 16:31:13 INFO Application started successfully
+2026-12-15 16:31:16 INFO Health check passed
+2026-12-15 16:31:19 WARNING High response time detected
+2026-12-15 16:31:22 ERROR Database connection failed
+2026-12-15 16:31:25 INFO Application started successfully
+2026-12-15 16:31:28 ERROR Database connection failed
+2026-12-15 16:31:31 INFO Health check passed
+2026-12-15 16:31:34 INFO Application started successfully
+2026-12-15 16:31:37 WARNING High response time detected
+2026-12-15 16:31:40 INFO Application started successfully
+2026-12-15 16:31:43 ERROR Database connection failed
+2026-12-15 16:31:46 WARNING High response time detected
+2026-12-15 16:31:49 INFO Application started successfully
+2026-12-15 16:31:52 ERROR Database connection failed
+2026-12-15 16:31:55 WARNING High response time detected
+2026-12-15 16:31:58 ERROR Database connection failed
+2026-12-15 16:32:01 ERROR Database connection failed
+2026-12-15 16:32:04 WARNING High response time detected
+2026-12-15 16:32:07 WARNING High response time detected
+2026-12-15 16:32:10 ERROR Database connection failed
+2026-12-15 16:32:13 WARNING High response time detected
+2026-12-15 16:32:16 INFO Application started successfully
+2026-12-15 16:32:19 INFO Application started successfully
+2026-12-15 16:32:22 INFO Application started successfully
+2026-12-15 16:32:25 INFO Health check passed
+2026-12-15 16:32:28 WARNING High response time detected
+2026-12-15 16:32:31 INFO Application started successfully
+2026-12-15 16:32:34 WARNING High response time detected
+2026-12-15 16:32:37 WARNING High response time detected
+2026-12-15 16:32:40 INFO Application started successfully
+2026-12-15 16:32:43 INFO Application started successfully
+2026-12-15 16:32:46 INFO Application started successfully
+2026-12-15 16:32:49 ERROR Database connection failed
+2026-12-15 16:32:52 ERROR Database connection failed
+2026-12-15 16:32:55 INFO Health check passed
+2026-12-15 16:32:58 INFO Application started successfully
+2026-12-15 16:33:01 ERROR Database connection failed
+2026-12-15 16:33:04 WARNING High response time detected
+2026-12-15 16:33:07 ERROR Database connection failed
+2026-12-15 16:33:11 ERROR Database connection failed
+2026-12-15 16:33:14 INFO Health check passed
+2026-12-15 16:33:17 INFO Application started successfully
+2026-12-15 16:33:20 INFO Health check passed
+2026-12-15 16:33:23 INFO Health check passed
+2026-12-15 16:33:26 ERROR Database connection failed
+2026-12-15 16:33:29 INFO Application started successfully
+2026-12-15 16:33:32 INFO Application started successfully
+2026-12-15 16:33:35 ERROR Database connection failed
+2026-12-15 16:33:38 WARNING High response time detected
+2026-12-15 16:33:41 INFO Application started successfully
+2026-12-15 16:33:44 ERROR Database connection failed
+2026-12-15 16:33:47 ERROR Database connection failed
+2026-12-15 16:33:50 ERROR Database connection failed
+2026-12-15 16:33:53 INFO Application started successfully
+2026-12-15 16:33:56 WARNING High response time detected
+2026-12-15 16:33:59 ERROR Database connection failed
+2026-12-15 16:34:02 ERROR Database connection failed
+2026-12-15 16:34:05 INFO Application started successfully
+2026-12-15 16:34:08 ERROR Database connection failed
+2026-12-15 16:34:11 ERROR Database connection failed
+2026-12-15 16:34:14 INFO Application started successfully
+2026-12-15 16:34:17 INFO Health check passed
+2026-12-15 16:34:20 ERROR Database connection failed
+2026-12-15 16:34:23 INFO Application started successfully
+2026-12-15 16:34:26 WARNING High response time detected
+2026-12-15 16:34:29 ERROR Database connection failed
+2026-12-15 16:34:32 INFO Health check passed
+2026-12-15 16:34:35 INFO Health check passed
+2026-12-15 16:34:38 WARNING High response time detected
+2026-12-15 16:34:41 WARNING High response time detected
+2026-12-15 16:34:44 ERROR Database connection failed
+2026-12-15 16:34:47 INFO Health check passed
+2026-12-15 16:34:50 WARNING High response time detected
+2026-12-15 16:34:53 ERROR Database connection failed
+2026-12-15 16:34:56 INFO Health check passed
+2026-12-15 16:34:59 WARNING High response time detected
+2026-12-15 16:35:02 ERROR Database connection failed
+2026-12-15 16:35:05 INFO Health check passed
+2026-12-15 16:35:08 ERROR Database connection failed
+2026-12-15 16:35:11 INFO Application started successfully
+2026-12-15 16:35:14 ERROR Database connection failed
+2026-12-15 16:35:17 WARNING High response time detected
+2026-12-15 16:35:20 INFO Health check passed
+2026-12-15 16:35:23 WARNING High response time detected
+2026-12-15 16:35:26 ERROR Database connection failed
+2026-12-15 16:35:29 ERROR Database connection failed
+2026-12-15 16:35:32 ERROR Database connection failed
+2026-12-15 16:35:35 INFO Health check passed
+2026-12-15 16:35:38 INFO Health check passed
+2026-12-15 16:35:41 ERROR Database connection failed
+2026-12-15 16:35:44 INFO Health check passed
+2026-12-15 16:35:47 INFO Health check passed
+2026-12-15 16:35:50 INFO Application started successfully
+2026-12-15 16:35:53 ERROR Database connection failed
+2026-12-15 16:35:56 INFO Health check passed
+2026-12-15 16:35:59 INFO Health check passed
+2026-12-15 16:36:02 INFO Application started successfully
+2026-12-15 16:36:05 INFO Health check passed
+2026-12-15 16:36:08 INFO Health check passed
+2026-12-15 16:36:11 INFO Health check passed
+2026-12-15 16:36:14 WARNING High response time detected
+2026-12-15 16:36:17 INFO Health check passed
+2026-12-15 16:36:20 INFO Application started successfully
+2026-12-15 16:36:23 WARNING High response time detected
+2026-12-15 16:36:26 INFO Application started successfully
+2026-12-15 16:36:29 INFO Application started successfully
+2026-12-15 16:36:32 ERROR Database connection failed
+2026-12-15 16:36:35 ERROR Database connection failed
+2026-12-15 16:36:38 INFO Application started successfully
+2026-12-15 16:36:41 WARNING High response time detected
+2026-12-15 16:36:44 INFO Application started successfully
+2026-12-15 16:36:47 INFO Health check passed
+2026-12-15 16:36:50 INFO Application started successfully
+2026-12-15 16:36:53 ERROR Database connection failed
+2026-12-15 16:36:56 WARNING High response time detected
+2026-12-15 16:36:59 ERROR Database connection failed
+2026-12-15 16:37:02 INFO Health check passed
+2026-12-15 16:37:05 WARNING High response time detected
+2026-12-15 16:37:08 INFO Health check passed
+2026-12-15 16:37:11 WARNING High response time detected
+2026-12-15 16:37:14 INFO Application started successfully
+2026-12-15 16:37:17 INFO Application started successfully
+2026-12-15 16:37:20 INFO Application started successfully
+2026-12-15 16:37:23 WARNING High response time detected
+2026-12-15 16:37:26 INFO Application started successfully
+2026-12-15 16:37:29 INFO Application started successfully
+2026-12-15 16:37:32 WARNING High response time detected
+2026-12-15 16:37:36 INFO Health check passed
+2026-12-15 16:37:39 INFO Application started successfully
+2026-12-15 16:37:42 ERROR Database connection failed
+2026-12-15 16:37:45 WARNING High response time detected
+2026-12-15 16:37:48 WARNING High response time detected
+2026-12-15 16:37:51 ERROR Database connection failed
+2026-12-15 16:37:54 INFO Application started successfully
+2026-12-15 16:37:57 INFO Health check passed
+2026-12-15 16:38:00 INFO Health check passed
+2026-12-15 16:38:03 WARNING High response time detected
+2026-12-15 16:38:06 ERROR Database connection failed
+2026-12-15 16:38:09 INFO Health check passed
+2026-12-15 16:38:12 ERROR Database connection failed
+2026-12-15 16:38:15 INFO Application started successfully
+2026-12-15 16:38:18 INFO Health check passed
+2026-12-15 16:38:21 INFO Application started successfully
+2026-12-15 16:38:24 INFO Application started successfully
+2026-12-15 16:38:27 INFO Application started successfully
+2026-12-15 16:38:30 INFO Application started successfully
+2026-12-15 16:38:33 INFO Health check passed
+2026-12-15 16:38:36 ERROR Database connection failed
+2026-12-15 16:38:39 WARNING High response time detected
+2026-12-15 16:38:42 ERROR Database connection failed
+2026-12-15 16:38:45 INFO Application started successfully
+2026-12-15 16:38:48 ERROR Database connection failed
+2026-12-15 16:38:51 INFO Health check passed
+2026-12-15 16:38:54 INFO Health check passed
+2026-12-15 16:38:57 WARNING High response time detected
+2026-12-15 16:39:00 ERROR Database connection failed
+2026-12-15 16:39:03 INFO Health check passed
+2026-12-15 16:39:06 INFO Health check passed
+2026-12-15 16:39:09 INFO Health check passed
+2026-12-15 16:39:12 WARNING High response time detected
+2026-12-15 16:39:15 WARNING High response time detected
+2026-12-15 16:39:18 ERROR Database connection failed
+2026-12-15 16:39:21 INFO Application started successfully
+2026-12-15 16:39:24 WARNING High response time detected
+2026-12-15 16:39:27 INFO Application started successfully
+2026-12-15 16:39:30 ERROR Database connection failed
+2026-12-15 16:39:33 WARNING High response time detected
+2026-12-15 16:39:36 WARNING High response time detected
+2026-12-15 16:39:39 ERROR Database connection failed
+2026-12-15 16:39:42 INFO Application started successfully
+2026-12-15 16:39:45 INFO Application started successfully
+2026-12-15 16:39:48 ERROR Database connection failed
+2026-12-15 16:39:51 ERROR Database connection failed
+2026-12-15 16:39:54 ERROR Database connection failed
+2026-12-15 16:39:57 INFO Application started successfully
+2026-12-15 16:40:00 ERROR Database connection failed
+2026-12-15 16:40:03 INFO Health check passed
+2026-12-15 16:40:06 ERROR Database connection failed
+2026-12-15 16:40:09 ERROR Database connection failed
+2026-12-15 16:40:12 ERROR Database connection failed
+2026-12-15 16:40:15 ERROR Database connection failed
+2026-12-15 16:40:18 INFO Health check passed
+2026-12-15 16:40:21 INFO Health check passed
+2026-12-15 16:40:24 INFO Application started successfully
+2026-12-15 16:40:27 ERROR Database connection failed
+2026-12-15 16:40:30 WARNING High response time detected
+2026-12-15 16:40:33 INFO Health check passed
+2026-12-15 16:40:36 WARNING High response time detected
+2026-12-15 16:40:39 INFO Application started successfully
+2026-12-15 16:40:42 INFO Application started successfully
+2026-12-15 16:40:45 WARNING High response time detected
+2026-12-15 16:40:48 INFO Application started successfully
+2026-12-15 16:40:51 INFO Health check passed
+2026-12-15 16:40:54 INFO Health check passed
+2026-12-15 16:40:57 INFO Health check passed
+2026-12-15 16:41:00 INFO Application started successfully
+2026-12-15 16:41:03 WARNING High response time detected
+2026-12-15 16:41:06 INFO Application started successfully
+2026-12-15 16:41:09 INFO Health check passed
+2026-12-15 16:41:12 INFO Health check passed
+2026-12-15 16:41:15 ERROR Database connection failed
+2026-12-15 16:41:18 WARNING High response time detected
+2026-12-15 16:41:21 WARNING High response time detected
+2026-12-15 16:41:24 INFO Application started successfully
+2026-12-15 16:41:27 ERROR Database connection failed
+2026-12-15 16:41:30 INFO Application started successfully
+2026-12-15 16:41:34 INFO Health check passed
+2026-12-15 16:41:37 INFO Application started successfully
+2026-12-15 16:41:40 ERROR Database connection failed
+2026-12-15 16:41:43 WARNING High response time detected
+2026-12-15 16:41:46 INFO Application started successfully
+2026-12-15 16:41:49 ERROR Database connection failed
+2026-12-15 16:41:52 ERROR Database connection failed
+2026-12-15 16:41:55 ERROR Database connection failed
+2026-12-15 16:41:58 INFO Application started successfully
+2026-12-15 16:42:01 INFO Application started successfully
+2026-12-15 16:42:04 INFO Application started successfully
+2026-12-15 16:42:07 INFO Application started successfully
+2026-12-15 16:42:10 ERROR Database connection failed
+2026-12-15 16:42:13 WARNING High response time detected
+2026-12-15 16:42:16 INFO Application started successfully
+2026-12-15 16:42:19 INFO Application started successfully
+2026-12-15 16:42:22 ERROR Database connection failed
+2026-12-15 16:42:25 INFO Application started successfully
+2026-12-15 16:42:28 WARNING High response time detected
+2026-12-15 16:42:31 INFO Application started successfully
+2026-12-15 16:42:34 WARNING High response time detected
+2026-12-15 16:42:37 ERROR Database connection failed
+2026-12-15 16:42:40 WARNING High response time detected
+2026-12-15 16:42:43 INFO Application started successfully
+2026-12-15 16:42:46 INFO Application started successfully
+2026-12-15 16:42:49 ERROR Database connection failed
+2026-12-15 16:42:52 ERROR Database connection failed
+2026-12-15 16:42:55 ERROR Database connection failed
+2026-12-15 16:42:58 ERROR Database connection failed
+2026-12-15 16:43:01 INFO Health check passed
+2026-12-15 16:43:04 INFO Health check passed
+2026-12-15 16:43:07 WARNING High response time detected
+2026-12-15 16:43:10 ERROR Database connection failed
+2026-12-15 16:43:13 WARNING High response time detected
+2026-12-15 16:43:16 ERROR Database connection failed
+2026-12-15 16:43:19 WARNING High response time detected
+2026-12-15 16:43:22 INFO Application started successfully
+2026-12-15 16:43:25 INFO Application started successfully
+2026-12-15 16:43:28 INFO Health check passed
+2026-12-15 16:43:31 INFO Health check passed
+2026-12-15 16:43:34 ERROR Database connection failed
+2026-12-15 16:43:37 ERROR Database connection failed
+2026-12-15 16:43:40 INFO Application started successfully
+2026-12-15 16:43:43 INFO Application started successfully
+2026-12-15 16:43:46 ERROR Database connection failed
+2026-12-15 16:43:49 INFO Application started successfully
+2026-12-15 16:43:52 WARNING High response time detected
+2026-12-15 16:43:55 WARNING High response time detected
+2026-12-15 16:43:58 ERROR Database connection failed
+2026-12-15 16:44:01 ERROR Database connection failed
+2026-12-15 16:44:04 ERROR Database connection failed
+2026-12-15 16:44:07 WARNING High response time detected
+2026-12-15 16:44:10 WARNING High response time detected
+2026-12-15 16:44:13 INFO Health check passed
+2026-12-15 16:44:16 ERROR Database connection failed
+2026-12-15 16:44:19 INFO Health check passed
+2026-12-15 16:44:22 INFO Health check passed
+2026-12-15 16:44:25 INFO Application started successfully
+2026-12-15 16:44:28 ERROR Database connection failed
+2026-12-15 16:44:31 INFO Application started successfully
+2026-12-15 16:44:34 INFO Health check passed
+2026-12-15 16:44:37 WARNING High response time detected
+2026-12-15 16:44:40 INFO Health check passed
+2026-12-15 16:44:43 WARNING High response time detected
+2026-12-15 16:44:46 WARNING High response time detected
+2026-12-15 16:44:49 ERROR Database connection failed
+2026-12-15 16:44:52 INFO Application started successfully
+2026-12-15 16:44:55 INFO Application started successfully
+2026-12-15 16:44:58 WARNING High response time detected
+2026-12-15 16:45:02 ERROR Database connection failed
+2026-12-15 16:45:05 ERROR Database connection failed
+2026-12-15 16:45:08 INFO Application started successfully
+2026-12-15 16:45:11 INFO Health check passed
+2026-12-15 16:45:14 WARNING High response time detected
+2026-12-15 16:45:17 INFO Health check passed
+2026-12-15 16:45:20 INFO Application started successfully
+2026-12-15 16:45:23 INFO Application started successfully
+2026-12-15 16:45:26 ERROR Database connection failed
+2026-12-15 16:45:29 WARNING High response time detected
+2026-12-15 16:45:32 INFO Health check passed
+2026-12-15 16:45:35 ERROR Database connection failed
+2026-12-15 16:45:38 WARNING High response time detected
+2026-12-15 16:45:41 INFO Health check passed
+2026-12-15 16:45:44 INFO Application started successfully
+2026-12-15 16:45:47 INFO Application started successfully
+2026-12-15 16:45:50 ERROR Database connection failed
+2026-12-15 16:45:53 INFO Health check passed
+2026-12-15 16:45:56 WARNING High response time detected
+2026-12-15 16:45:59 WARNING High response time detected
+2026-12-15 16:46:02 INFO Application started successfully
+2026-12-15 16:46:05 INFO Application started successfully
+2026-12-15 16:46:08 INFO Application started successfully
+2026-12-15 16:46:11 ERROR Database connection failed
+2026-12-15 16:46:14 INFO Health check passed
+2026-12-15 16:46:17 ERROR Database connection failed
+2026-12-15 16:46:20 INFO Application started successfully
+2026-12-15 16:46:23 INFO Health check passed
+2026-12-15 16:46:26 WARNING High response time detected
+2026-12-15 16:46:29 INFO Health check passed
+2026-12-15 16:46:32 WARNING High response time detected
+2026-12-15 16:46:35 INFO Application started successfully
+2026-12-15 16:46:38 WARNING High response time detected
+2026-12-15 16:46:41 WARNING High response time detected
+2026-12-15 16:46:44 ERROR Database connection failed
+2026-12-15 16:46:47 ERROR Database connection failed
+2026-12-15 16:46:50 INFO Application started successfully
+2026-12-15 16:46:53 WARNING High response time detected
+2026-12-15 16:46:56 ERROR Database connection failed
+2026-12-15 16:46:59 ERROR Database connection failed
+2026-12-15 16:47:02 ERROR Database connection failed
+2026-12-15 16:47:05 WARNING High response time detected
+2026-12-15 16:47:08 ERROR Database connection failed
+2026-12-15 16:47:11 INFO Health check passed
+2026-12-15 16:47:14 WARNING High response time detected
+2026-12-15 16:47:17 ERROR Database connection failed
+2026-12-15 16:47:20 INFO Health check passed
+2026-12-15 16:47:23 WARNING High response time detected
+2026-12-15 16:47:26 INFO Application started successfully
+2026-12-15 16:47:29 ERROR Database connection failed
+2026-12-15 16:47:32 ERROR Database connection failed
+2026-12-15 16:47:35 INFO Health check passed
+2026-12-15 16:47:38 INFO Health check passed
+2026-12-15 16:47:41 ERROR Database connection failed
+2026-12-15 16:47:44 WARNING High response time detected
+2026-12-15 16:47:47 WARNING High response time detected
+2026-12-15 16:47:50 INFO Application started successfully
+2026-12-15 16:47:53 INFO Application started successfully
+2026-12-15 16:47:56 WARNING High response time detected
+2026-12-15 16:47:59 INFO Health check passed
+2026-12-15 16:48:02 ERROR Database connection failed
+2026-12-15 16:48:05 WARNING High response time detected
+2026-12-15 16:48:08 INFO Application started successfully
+2026-12-15 16:48:11 INFO Application started successfully
+2026-12-15 16:48:14 WARNING High response time detected
+2026-12-15 16:48:17 WARNING High response time detected
+2026-12-15 16:48:20 WARNING High response time detected
+2026-12-15 16:48:23 WARNING High response time detected
+2026-12-15 16:48:26 ERROR Database connection failed
+2026-12-15 16:48:29 ERROR Database connection failed
+2026-12-15 16:48:32 INFO Health check passed
+2026-12-15 16:48:36 INFO Health check passed
+2026-12-15 16:48:39 INFO Health check passed
+2026-12-15 16:48:42 INFO Application started successfully
+2026-12-15 16:48:45 ERROR Database connection failed
+2026-12-15 16:48:48 INFO Application started successfully
+2026-12-15 16:48:51 WARNING High response time detected
+2026-12-15 16:48:54 INFO Application started successfully
+2026-12-15 16:48:57 INFO Health check passed
+2026-12-15 16:49:00 WARNING High response time detected
+2026-12-15 16:49:03 ERROR Database connection failed
+2026-12-15 16:49:06 INFO Health check passed
+2026-12-15 16:49:09 INFO Application started successfully
+2026-12-15 16:49:12 INFO Application started successfully
+2026-12-15 16:49:15 ERROR Database connection failed
+2026-12-15 16:49:18 INFO Health check passed
+2026-12-15 16:49:21 ERROR Database connection failed
+2026-12-15 16:49:24 INFO Application started successfully
+2026-12-15 16:49:27 INFO Application started successfully
+2026-12-15 16:49:30 WARNING High response time detected
+2026-12-15 16:49:33 INFO Application started successfully
+2026-12-15 16:49:36 INFO Health check passed
+2026-12-15 16:49:39 INFO Application started successfully
+2026-12-15 16:49:42 INFO Application started successfully
+2026-12-15 16:49:45 INFO Application started successfully
+2026-12-15 16:49:48 ERROR Database connection failed
+2026-12-15 16:49:51 ERROR Database connection failed
+2026-12-15 16:49:54 WARNING High response time detected
+2026-12-15 16:49:57 INFO Application started successfully
+2026-12-15 16:50:00 INFO Health check passed
+2026-12-15 16:50:03 INFO Health check passed
+2026-12-15 16:50:06 ERROR Database connection failed
+2026-12-15 16:50:09 WARNING High response time detected
+2026-12-15 16:50:12 INFO Health check passed
+2026-12-15 16:50:15 ERROR Database connection failed
+2026-12-15 16:50:18 WARNING High response time detected
+2026-12-15 16:50:21 INFO Application started successfully
+2026-12-15 16:50:24 INFO Health check passed
+2026-12-15 16:50:27 ERROR Database connection failed
+2026-12-15 16:50:30 ERROR Database connection failed
+2026-12-15 16:50:33 INFO Health check passed
+2026-12-15 16:50:36 WARNING High response time detected
+2026-12-15 16:50:39 INFO Application started successfully
+2026-12-15 16:50:42 ERROR Database connection failed
+2026-12-15 16:50:45 ERROR Database connection failed
+2026-12-15 16:50:48 INFO Application started successfully
+2026-12-15 16:50:51 INFO Application started successfully
+2026-12-15 16:50:54 INFO Health check passed
+2026-12-15 16:50:57 ERROR Database connection failed
+2026-12-15 16:51:00 INFO Health check passed
+2026-12-15 16:51:03 INFO Health check passed
+2026-12-15 16:51:06 INFO Health check passed
+2026-12-15 16:51:09 INFO Application started successfully
+2026-12-15 16:51:12 WARNING High response time detected
+2026-12-15 16:51:15 INFO Application started successfully
+2026-12-15 16:51:18 INFO Health check passed
+2026-12-15 16:51:21 WARNING High response time detected
+2026-12-15 16:51:24 INFO Health check passed
+2026-12-15 16:51:27 ERROR Database connection failed
+2026-12-15 16:51:30 INFO Application started successfully
+2026-12-15 16:51:33 INFO Health check passed
+2026-12-15 16:51:36 ERROR Database connection failed
+2026-12-15 16:51:39 ERROR Database connection failed
+2026-12-15 16:51:42 ERROR Database connection failed
+2026-12-15 16:51:45 WARNING High response time detected
+2026-12-15 16:51:48 WARNING High response time detected
+2026-12-15 16:51:51 ERROR Database connection failed
+2026-12-15 16:51:54 INFO Health check passed
+2026-12-15 16:51:57 ERROR Database connection failed
+2026-12-15 16:52:00 ERROR Database connection failed
+2026-12-15 16:52:03 INFO Health check passed
+2026-12-15 16:52:06 INFO Health check passed
+2026-12-15 16:52:09 WARNING High response time detected
+2026-12-15 16:52:12 INFO Application started successfully
+2026-12-15 16:52:15 ERROR Database connection failed
+2026-12-15 16:52:18 WARNING High response time detected
+2026-12-15 16:52:21 WARNING High response time detected
+2026-12-15 16:52:24 WARNING High response time detected
+2026-12-15 16:52:27 INFO Health check passed
+2026-12-15 16:52:30 INFO Application started successfully
+2026-12-15 16:52:33 ERROR Database connection failed
+2026-12-15 16:52:37 INFO Application started successfully
+2026-12-15 16:52:40 ERROR Database connection failed
+2026-12-15 16:52:43 INFO Application started successfully
+2026-12-15 16:52:46 INFO Health check passed
+2026-12-15 16:52:49 WARNING High response time detected
+2026-12-15 16:52:52 ERROR Database connection failed
+2026-12-15 16:52:55 INFO Health check passed
+2026-12-15 16:52:58 ERROR Database connection failed
+2026-12-15 16:53:01 INFO Health check passed
+2026-12-15 16:53:04 ERROR Database connection failed
+2026-12-15 16:53:07 INFO Health check passed
+2026-12-15 16:53:10 INFO Application started successfully
