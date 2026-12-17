@@ -90,3 +90,4 @@ docker compose down -v
 - Configure Loki datasource in Grafana.
 - Search logs using LogQL.
 - Investigate application errors.
+Logs are collected, forwarded to Loki, and visualized through Grafana.
