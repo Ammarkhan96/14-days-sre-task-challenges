@@ -1,0 +1,58 @@
+services:
+
+  demo-app:
+    image: python:3.12-alpine
+    container_name: sre07-demo-app
+    restart: unless-stopped
+    ports:
+      - "8088:8080"
+    volumes:
+      - ./app:/app:ro
+    command: ["python", "/app/app.py"]
+
+  blackbox-exporter:
+    image: prom/blackbox-exporter:v0.27.0
+    container_name: sre07-blackbox-exporter
+    restart: unless-stopped
+    ports:
+      - "9115:9115"
+    volumes:
+      - ./blackbox/blackbox.yml:/etc/blackbox_exporter/config.yml:ro
+    command:
+      - "--config.file=/etc/blackbox_exporter/config.yml"
+
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    container_name: sre07-prometheus
+    restart: unless-stopped
+    ports:
+      - "9095:9090"
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./prometheus/alert.rules.yml:/etc/prometheus/alert.rules.yml:ro
+      - prometheus_data:/prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.path=/prometheus"
+    depends_on:
+      - demo-app
+      - blackbox-exporter
+
+  grafana:
+    image: grafana/grafana:12.1.0
+    container_name: sre07-grafana
+    restart: unless-stopped
+    ports:
+      - "3005:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin123
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+    depends_on:
+      - prometheus
+
+volumes:
+  prometheus_data:
+  grafana_data:

@@ -1,0 +1,30 @@
+groups:
+  - name: blackbox-alerts
+    rules:
+
+      - alert: WebsiteDown
+        expr: probe_success{job="blackbox-http"} == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Website is unreachable"
+          description: "HTTP probe has failed for {{ $labels.instance }}."
+
+      - alert: HighResponseTime
+        expr: probe_duration_seconds{job="blackbox-http"} > 2
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Website response time is high"
+          description: "Response time exceeded 2 seconds."
+
+      - alert: TCPServiceDown
+        expr: probe_success{job="blackbox-tcp"} == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "TCP service is unreachable"
+          description: "TCP connection to the application failed."
