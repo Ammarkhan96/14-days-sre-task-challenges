@@ -1,0 +1,10 @@
+2026-12-24 09:00:00 INFO Application started
+2026-12-24 09:01:00 INFO Database connected
+2026-12-24 09:02:00 ERROR Database connection failed
+2026-12-24 09:03:00 INFO Retry successful
+2026-12-24 09:04:00 WARNING High memory usage
+2026-12-24 09:05:00 ERROR API request failed
+2026-12-24 09:06:00 INFO Application running
+2026-12-24 09:07:00 ERROR Payment service unavailable
+2026-12-24 09:08:00 WARNING Slow response time
+2026-12-24 11:36:59 ERROR Server connection lost

@@ -1,0 +1,19 @@
+==================================
+       SRE LOG MONITOR REPORT
+==================================
+Date: Thu Dec 24 11:37:06 AM PKT 2026
+
+Total Errors: 4
+Total Warnings: 2
+Total Info: 4
+
+Error Details:
+2026-12-24 09:02:00 ERROR Database connection failed
+2026-12-24 09:05:00 ERROR API request failed
+2026-12-24 09:07:00 ERROR Payment service unavailable
+2026-12-24 11:36:59 ERROR Server connection lost
+
+Warning Details:
+2026-12-24 09:04:00 WARNING High memory usage
+2026-12-24 09:08:00 WARNING Slow response time
+==================================
