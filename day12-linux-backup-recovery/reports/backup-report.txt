@@ -1,0 +1,5 @@
+Linux Backup Report
+Date: 2026-12-30_16-11-07
+Status: FAILED
+Message: Backup integrity verification failed
+Backup: backups/backup-2026-12-30_16-11-07.tar.gz

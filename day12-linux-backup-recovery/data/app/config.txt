@@ -1,0 +1,6 @@
+Application: SRE Demo Application
+Environment: Development
+Port: 8000
+Database: PostgreSQL
+Status: Active
+
