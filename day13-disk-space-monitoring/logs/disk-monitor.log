@@ -1,0 +1,6 @@
+[2027-01-01 12:13:26] HEALTHY: / disk usage is 67%
+[2027-01-01 12:13:26] HEALTHY: /sys/firmware/efi/efivars disk usage is 25%
+[2027-01-01 12:13:26] HEALTHY: /boot/efi disk usage is 1%
+[2027-01-01 12:15:01] HEALTHY: / disk usage is 67%
+[2027-01-01 12:15:01] HEALTHY: /sys/firmware/efi/efivars disk usage is 25%
+[2027-01-01 12:15:01] HEALTHY: /boot/efi disk usage is 1%

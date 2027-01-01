@@ -1,0 +1,7 @@
+Linux Disk Monitoring Report
+Date: 2027-01-01 12:15:01
+------------------------------------
+FILESYSTEM                USAGE      MOUNTPOINT      STATUS    
+/dev/nvme0n1p2            67%        /               HEALTHY   
+efivarfs                  25%        /sys/firmware/efi/efivars HEALTHY   
+/dev/nvme0n1p1            1%         /boot/efi       HEALTHY   
